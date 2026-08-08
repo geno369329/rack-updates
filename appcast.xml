@@ -7,7 +7,7 @@
     <item>
       <title>1.3</title>
       <pubDate>Fri, 08 Aug 2026 18:00:00 +0000</pubDate>
-      <sparkle:version>1</sparkle:version>
+      <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
@@ -31,8 +31,8 @@
       ]]></description>
       <enclosure
         url="https://github.com/geno369329/drivecatalog-updates/releases/download/v1.3/DriveCatalog-1.3.zip"
-        sparkle:edSignature="E7wuUN7IhMUE7n7IyfDOIbMXYZub3YDYFI31cwPD17+dji/8uDpnTPUg6VcGfMvoZD1gl3A8AWMTQkdT1Bu1Cg=="
-        length="6431456"
+        sparkle:edSignature="YdgFSdKtWlswaAJdgEZ0gzERI0xRzd99oXxYjrxlbsbadRRuOjARacnfemNHrDR8DU09F6W72Ad+t8CW2W0XDQ=="
+        length="6431455"
         type="application/octet-stream" />
     </item>
   </channel>
