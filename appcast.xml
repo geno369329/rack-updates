@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Drive Catalog</title>
+    <description>Updates for Drive Catalog</description>
+    <language>en</language>
+    <item>
+      <title>1.3</title>
+      <pubDate>Fri, 08 Aug 2026 18:00:00 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>In-app updates</h3>
+        <p>Drive Catalog now checks for its own updates and offers them here,
+        with the notes, rather than being replaced by hand on each Mac. Nothing
+        installs on its own — you choose every time.</p>
+        <h3>Add folders from anywhere</h3>
+        <p>Right-click a folder in a drive's tree, or use Add Folder in a project
+        to pick one straight off a plugged-in drive. Search is no longer the only
+        way in.</p>
+        <h3>Fixes</h3>
+        <ul>
+          <li>Project tags could be erased by a sync from a Mac that was out of
+          date. Removals are now recorded rather than inferred from absence, so
+          a Mac that has not heard about a folder can no longer delete it.</li>
+          <li>The sync ran every few seconds forever — it was writing into the
+          folder it watches and retriggering itself.</li>
+          <li>Every table column resizes, including Size and Modified.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/geno369329/drivecatalog-updates/releases/download/v1.3/DriveCatalog-1.3.zip"
+        sparkle:edSignature="E7wuUN7IhMUE7n7IyfDOIbMXYZub3YDYFI31cwPD17+dji/8uDpnTPUg6VcGfMvoZD1gl3A8AWMTQkdT1Bu1Cg=="
+        length="6431456"
+        type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
