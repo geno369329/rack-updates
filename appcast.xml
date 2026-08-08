@@ -1,9 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>Drive Catalog</title>
-    <description>Updates for Drive Catalog</description>
+    <title>Rack</title>
+    <description>Updates for Rack</description>
     <language>en</language>
+    <item>
+      <title>1.4</title>
+      <pubDate>Fri, 08 Aug 2026 19:30:00 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>Drive Catalog is now Rack</h3>
+        <p>A rack is where the drives live, so that is what it is called. Same
+        app, same catalog, same settings — nothing to re-enter.</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/geno369329/rack-updates/releases/download/v1.4/Rack-1.4.zip"
+        sparkle:edSignature="s9kOYyvuhConN1i1daDsf66dJyXBcvcgSDNHaLArm4eXLzLnIOkQWpE+1qfpxZ3QTyIXl5593LCwI4ArQRdPAg=="
+        length="6423093"
+        type="application/octet-stream" />
+    </item>
     <item>
       <title>1.3</title>
       <pubDate>Fri, 08 Aug 2026 18:00:00 +0000</pubDate>
