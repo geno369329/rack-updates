@@ -5,6 +5,28 @@
     <description>Updates for Rack</description>
     <language>en</language>
     <item>
+      <title>1.5</title>
+      <pubDate>Fri, 08 Aug 2026 21:00:00 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>Two Macs could disagree about a project forever</h3>
+        <p>Folder tags were only merged when the whole project had been touched
+        more recently on the other Mac. If both machines had edited, one
+        direction synced and the other never did &mdash; a folder you untagged
+        here stayed tagged there indefinitely.</p>
+        <p>Tags now merge on their own timestamps, independently of the project.
+        Nothing was ever lost; the two sides just never agreed. Update both Macs
+        and they will converge on the next sync.</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/geno369329/rack-updates/releases/download/v1.5/Rack-1.5.zip"
+        sparkle:edSignature="6xJ3c7DB5i/FjHNV1evKMw/EQ1qepr0fhsap22lKuGJyAuWxUGw+r+nRKulB4OGFUmEwR6Z3ZGeZk/YWloBXAQ=="
+        length="6425098"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.4</title>
       <pubDate>Fri, 08 Aug 2026 19:30:00 +0000</pubDate>
       <sparkle:version>3</sparkle:version>
