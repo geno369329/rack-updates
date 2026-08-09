@@ -5,6 +5,32 @@
     <description>Updates for Rack</description>
     <language>en</language>
     <item>
+      <title>1.6</title>
+      <pubDate>Fri, 08 Aug 2026 23:30:00 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>Notion drive links now mean something</h3>
+        <p>Link a drive to a project in Notion and it appears in that project in
+        Rack. Settings &rarr; Notion &rarr; Sync with Notion shows exactly what
+        will change before anything is written, with a progress bar while it
+        works.</p>
+        <p>Rack pushes drive facts out &mdash; capacity, free space, and a
+        Volume UUID so drives match exactly instead of by name. Notion never
+        touches folders you tagged by hand.</p>
+        <h3>Two Macs could disagree about a project forever</h3>
+        <p>Folder tags were only merged when the whole project had been touched
+        more recently on the other Mac. Both machines editing meant one
+        direction synced and the other never did. Fixed &mdash; update both.</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/geno369329/rack-updates/releases/download/v1.6/Rack-1.6.zip"
+        sparkle:edSignature="yZBf0PG5Rm84aPmB8hHEwOfjWyJrMb1efxNd55H/VIzfRRv8XMYMIyMohFIwPL9YGPefZUP3OSJqFUdZXjpkAA=="
+        length="6573366"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.5</title>
       <pubDate>Fri, 08 Aug 2026 21:00:00 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
