@@ -5,6 +5,38 @@
     <description>Updates for Rack</description>
     <language>en</language>
     <item>
+      <title>1.8</title>
+      <pubDate>Sat, 09 Aug 2026 01:30:00 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>Projects list folders, by name</h3>
+        <p>A drive linked in Notion names no folder, so it no longer sits in the
+        table reading &ldquo;Entire drive&rdquo;. Those drives move to a line
+        above the table &mdash; work to do rather than contents. Open one and
+        you get that drive&rsquo;s real folders, each with a + that adds it to
+        the project by name. No need to plug the drive in.</p>
+        <h3>Ignore drives you do not care about</h3>
+        <p>Right-click a drive &rarr; Ignore. It stays searchable but leaves the
+        sidebar, stops offering to scan when plugged in, and drops out of
+        Notion. Built for the utility partitions that ship on G-Technology
+        enclosures.</p>
+        <h3>Column resizing</h3>
+        <p>Dragging a column now takes space from whichever other column has
+        room, not only the one to its left &mdash; which is why the leftmost one
+        sometimes would not move at all.</p>
+        <h3>Also since 1.4</h3>
+        <p>Two Macs could disagree about a project forever; fixed in 1.5. Notion
+        drive links, with a preview and a progress bar; 1.6.</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/geno369329/rack-updates/releases/download/v1.8/Rack-1.8.zip"
+        sparkle:edSignature="6SnJ6pzXB7QCHSPC055rjxjHUoqMZTz10vJsZgFRNjNTtaC7XlIFqVhxFGYt9V0i2D/sli8SpsUoikfUZVE/CQ=="
+        length="6671711"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>1.6</title>
       <pubDate>Fri, 08 Aug 2026 23:30:00 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
